@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Salon</string>
+    <string name="brand_name">Luxe Salon</string>
+    <string name="brand_tagline">Beauty Atelier</string>
+    <string name="brand_eyebrow">Private beauty atelier</string>
+    <string name="hero_subtitle">Precision hair, luminous skin, refined nails, and occasion styling in a calm, detail-led salon experience.</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_book">Book</string>
+    <string name="nav_contact">Contact</string>
+
+    <string name="action_book_appointment">Book an Appointment</string>
+    <string name="action_explore_services">Explore Services</string>
+    <string name="action_meet_team">Meet the Team</string>
+    <string name="action_request_appointment">Request Appointment</string>
+    <string name="action_send_message">Send Message</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_instagram">Instagram</string>
+    <string name="action_open_maps">Open in Maps</string>
+    <string name="action_call">Call Atelier</string>
+    <string name="action_email">Email Atelier</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_attach_photo">Attach Inspiration Photo</string>
+    <string name="action_remove_photo">Remove Photo</string>
+
+    <string name="salon_address">Karbala Rd, Nautanwa, Uttar Pradesh 273164</string>
+    <string name="salon_phone">+91 63930 19726</string>
+    <string name="salon_email">agraharisaksham0109@gmail.com</string>
+    <string name="salon_hours_weekday">Mon – Fri: 9:00 AM – 8:00 PM</string>
+    <string name="salon_hours_sat">Saturday: 9:00 AM – 6:00 PM</string>
+    <string name="salon_hours_sun">Sunday: 10:00 AM – 4:00 PM</string>
+
+    <string name="offline_banner">You are offline. Requests will be saved on your device until you reconnect.</string>
+    <string name="notification_channel_bookings">Appointment Updates</string>
+    <string name="notification_channel_bookings_desc">Confirmations and status alerts for your salon booking requests.</string>
+    <string name="local_photo_note">Saved locally on your device for reference during consultation.</string>
+
+    <string name="cd_salon_logo">Luxe Salon emblem</string>
+    <string name="cd_whatsapp_fab">Message Luxe Salon on WhatsApp</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_close_lightbox">Close image preview</string>
+    <string name="cd_gallery_image">Luxe Salon gallery image</string>
+    <string name="cd_service_image">Salon service photograph</string>
+    <string name="cd_inspiration_photo">Selected hair or style inspiration photo</string>
+</resources>

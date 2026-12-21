@@ -1,0 +1,5 @@
+{
+  "name": "Salon",
+  "description": "Native Android app for Luxe Salon — explore signature hair, color, skincare, bridal, and spa rituals, browse the editorial gallery, request appointments, and connect with the atelier via the live MERN backend.",
+  "requestFramePermissions": []
+}
